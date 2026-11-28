@@ -418,6 +418,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0543-diameter-of-binary-tree](https://github.com/MohammadM01/Daily-DSA/tree/master/0543-diameter-of-binary-tree) |
 | [1254-number-of-closed-islands](https://github.com/MohammadM01/Daily-DSA/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/MohammadM01/Daily-DSA/tree/master/1267-count-servers-that-communicate) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/MohammadM01/Daily-DSA/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
@@ -625,11 +626,13 @@
 ## Tree
 |  |
 | ------- |
+| [0543-diameter-of-binary-tree](https://github.com/MohammadM01/Daily-DSA/tree/master/0543-diameter-of-binary-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/MohammadM01/Daily-DSA/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/MohammadM01/Daily-DSA/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Binary Tree
 |  |
 | ------- |
+| [0543-diameter-of-binary-tree](https://github.com/MohammadM01/Daily-DSA/tree/master/0543-diameter-of-binary-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/MohammadM01/Daily-DSA/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Geometry
 |  |
@@ -683,4 +686,8 @@
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/MohammadM01/Daily-DSA/tree/master/3934-smallest-unique-subarray) |
+## DP on Trees
+|  |
+| ------- |
+| [0543-diameter-of-binary-tree](https://github.com/MohammadM01/Daily-DSA/tree/master/0543-diameter-of-binary-tree) |
 <!---LeetCode Topics End-->
