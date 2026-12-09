@@ -55,6 +55,7 @@
 | [2097-valid-arrangement-of-pairs](https://github.com/MohammadM01/Daily-DSA/tree/master/2097-valid-arrangement-of-pairs) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/MohammadM01/Daily-DSA/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2256-minimum-average-difference](https://github.com/MohammadM01/Daily-DSA/tree/master/2256-minimum-average-difference) |
+| [2301-match-substring-after-replacement](https://github.com/MohammadM01/Daily-DSA/tree/master/2301-match-substring-after-replacement) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/MohammadM01/Daily-DSA/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/MohammadM01/Daily-DSA/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2746-decremental-string-concatenation](https://github.com/MohammadM01/Daily-DSA/tree/master/2746-decremental-string-concatenation) |
@@ -151,6 +152,7 @@
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/MohammadM01/Daily-DSA/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/MohammadM01/Daily-DSA/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/MohammadM01/Daily-DSA/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [2301-match-substring-after-replacement](https://github.com/MohammadM01/Daily-DSA/tree/master/2301-match-substring-after-replacement) |
 | [2747-count-zero-request-servers](https://github.com/MohammadM01/Daily-DSA/tree/master/2747-count-zero-request-servers) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/MohammadM01/Daily-DSA/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/MohammadM01/Daily-DSA/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
@@ -300,6 +302,7 @@
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/MohammadM01/Daily-DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/MohammadM01/Daily-DSA/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/MohammadM01/Daily-DSA/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2301-match-substring-after-replacement](https://github.com/MohammadM01/Daily-DSA/tree/master/2301-match-substring-after-replacement) |
 | [2409-count-days-spent-together](https://github.com/MohammadM01/Daily-DSA/tree/master/2409-count-days-spent-together) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/MohammadM01/Daily-DSA/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2746-decremental-string-concatenation](https://github.com/MohammadM01/Daily-DSA/tree/master/2746-decremental-string-concatenation) |
@@ -755,4 +758,8 @@
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/MohammadM01/Daily-DSA/tree/master/2097-valid-arrangement-of-pairs) |
+## String Matching
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/MohammadM01/Daily-DSA/tree/master/2301-match-substring-after-replacement) |
 <!---LeetCode Topics End-->
