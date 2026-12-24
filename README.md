@@ -479,6 +479,7 @@
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/MohammadM01/Daily-DSA/tree/master/0070-climbing-stairs) |
+| [0319-bulb-switcher](https://github.com/MohammadM01/Daily-DSA/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/MohammadM01/Daily-DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/MohammadM01/Daily-DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0509-fibonacci-number](https://github.com/MohammadM01/Daily-DSA/tree/master/0509-fibonacci-number) |
@@ -790,4 +791,8 @@
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/MohammadM01/Daily-DSA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/MohammadM01/Daily-DSA/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
