@@ -341,6 +341,7 @@
 |  |
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/MohammadM01/Daily-DSA/tree/master/0301-remove-invalid-parentheses) |
+| [0672-bulb-switcher-ii](https://github.com/MohammadM01/Daily-DSA/tree/master/0672-bulb-switcher-ii) |
 | [1096-brace-expansion-ii](https://github.com/MohammadM01/Daily-DSA/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/MohammadM01/Daily-DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/MohammadM01/Daily-DSA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -465,6 +466,7 @@
 | ------- |
 | [0110-balanced-binary-tree](https://github.com/MohammadM01/Daily-DSA/tree/master/0110-balanced-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/MohammadM01/Daily-DSA/tree/master/0543-diameter-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/MohammadM01/Daily-DSA/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/MohammadM01/Daily-DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/MohammadM01/Daily-DSA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/MohammadM01/Daily-DSA/tree/master/1254-number-of-closed-islands) |
@@ -484,6 +486,7 @@
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/MohammadM01/Daily-DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0509-fibonacci-number](https://github.com/MohammadM01/Daily-DSA/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/MohammadM01/Daily-DSA/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/MohammadM01/Daily-DSA/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/MohammadM01/Daily-DSA/tree/master/0836-rectangle-overlap) |
 | [1201-ugly-number-iii](https://github.com/MohammadM01/Daily-DSA/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/MohammadM01/Daily-DSA/tree/master/1352-product-of-the-last-k-numbers) |
@@ -534,6 +537,7 @@
 |  |
 | ------- |
 | [0645-set-mismatch](https://github.com/MohammadM01/Daily-DSA/tree/master/0645-set-mismatch) |
+| [0672-bulb-switcher-ii](https://github.com/MohammadM01/Daily-DSA/tree/master/0672-bulb-switcher-ii) |
 | [1386-cinema-seat-allocation](https://github.com/MohammadM01/Daily-DSA/tree/master/1386-cinema-seat-allocation) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/MohammadM01/Daily-DSA/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/MohammadM01/Daily-DSA/tree/master/3513-number-of-unique-xor-triplets-i) |
